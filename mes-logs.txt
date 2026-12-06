@@ -1,0 +1,374 @@
+Dec 04 18:30:07 mvtest systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Dec 04 18:30:07 mvtest sshd[6820]: Server listening on 0.0.0.0 port 22.
+Dec 04 18:30:07 mvtest sshd[6820]: Server listening on :: port 22.
+Dec 04 18:30:07 mvtest systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Dec 04 20:39:47 mvtest systemd[1]: Stopping ssh.service - OpenBSD Secure Shell server...
+Dec 04 20:39:47 mvtest sshd[6820]: Received signal 15; terminating.
+Dec 04 20:39:47 mvtest systemd[1]: ssh.service: Deactivated successfully.
+Dec 04 20:39:47 mvtest systemd[1]: Stopped ssh.service - OpenBSD Secure Shell server.
+-- Boot 5e0b68e373714a8c91a79ad0c11890e7 --
+Dec 04 20:41:29 mvtest systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Dec 04 20:41:29 mvtest sshd[1381]: Server listening on 0.0.0.0 port 22.
+Dec 04 20:41:29 mvtest sshd[1381]: Server listening on :: port 22.
+Dec 04 20:41:29 mvtest systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Dec 04 21:16:59 mvtest sshd-session[6622]: Accepted password for vboxuser from fe80::609b:870c:8d31:834%enp0s3 port 55104 ssh2
+Dec 04 21:16:59 mvtest sshd-session[6622]: pam_unix(sshd:session): session opened for user vboxuser(uid=1000) by vboxuser(uid=0)
+Dec 04 21:31:31 mvtest sshd-session[9790]: Invalid user test from 192.168.11.218 port 46746
+Dec 04 21:31:31 mvtest sshd-session[9790]: pam_unix(sshd:auth): check pass; user unknown
+Dec 04 21:31:31 mvtest sshd-session[9790]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.11.218
+Dec 04 21:31:32 mvtest sshd-session[9790]: Failed password for invalid user test from 192.168.11.218 port 46746 ssh2
+Dec 04 21:31:33 mvtest sshd-session[9790]: Connection closed by invalid user test 192.168.11.218 port 46746 [preauth]
+Dec 04 21:31:33 mvtest sshd-session[9796]: Invalid user faux_user from 192.168.11.218 port 46754
+Dec 04 21:31:33 mvtest sshd-session[9796]: pam_unix(sshd:auth): check pass; user unknown
+Dec 04 21:31:33 mvtest sshd-session[9796]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.11.218
+Dec 04 21:31:35 mvtest sshd-session[9796]: Failed password for invalid user faux_user from 192.168.11.218 port 46754 ssh2
+Dec 04 21:31:37 mvtest sshd-session[9796]: Connection closed by invalid user faux_user 192.168.11.218 port 46754 [preauth]
+Dec 04 21:31:38 mvtest sshd-session[9802]: Invalid user test from 192.168.11.218 port 46762
+Dec 04 21:31:38 mvtest sshd-session[9802]: pam_unix(sshd:auth): check pass; user unknown
+Dec 04 21:31:38 mvtest sshd-session[9802]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.11.218
+Dec 04 21:31:39 mvtest sshd-session[9802]: Failed password for invalid user test from 192.168.11.218 port 46762 ssh2
+Dec 04 21:31:41 mvtest sshd-session[9802]: Connection closed by invalid user test 192.168.11.218 port 46762 [preauth]
+Dec 04 21:31:41 mvtest sshd-session[9807]: Invalid user ubuntu from 192.168.11.218 port 35934
+Dec 04 21:31:41 mvtest sshd-session[9807]: pam_unix(sshd:auth): check pass; user unknown
+Dec 04 21:31:41 mvtest sshd-session[9807]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.11.218
+Dec 04 21:31:43 mvtest sshd-session[9807]: Failed password for invalid user ubuntu from 192.168.11.218 port 35934 ssh2
+Dec 04 21:31:43 mvtest sshd-session[9807]: Connection closed by invalid user ubuntu 192.168.11.218 port 35934 [preauth]
+Dec 04 21:31:43 mvtest sshd-session[9811]: Invalid user admin from 192.168.11.218 port 35936
+Dec 04 21:31:43 mvtest sshd-session[9811]: pam_unix(sshd:auth): check pass; user unknown
+Dec 04 21:31:43 mvtest sshd-session[9811]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.11.218
+Dec 04 21:31:45 mvtest sshd-session[9811]: Failed password for invalid user admin from 192.168.11.218 port 35936 ssh2
+Dec 04 21:31:46 mvtest sshd-session[9811]: Connection closed by invalid user admin 192.168.11.218 port 35936 [preauth]
+Dec 04 21:31:47 mvtest sshd-session[9818]: Invalid user admin from 192.168.11.218 port 35950
+Dec 04 21:31:47 mvtest sshd-session[9818]: pam_unix(sshd:auth): check pass; user unknown
+Dec 04 21:31:47 mvtest sshd-session[9818]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.11.218
+Dec 04 21:31:48 mvtest sshd-session[9818]: Failed password for invalid user admin from 192.168.11.218 port 35950 ssh2
+Dec 04 21:31:50 mvtest sshd-session[9818]: Connection closed by invalid user admin 192.168.11.218 port 35950 [preauth]
+Dec 04 21:31:50 mvtest unix_chkpwd[9824]: password check failed for user (root)
+Dec 04 21:31:50 mvtest sshd-session[9822]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.11.218  user=root
+Dec 04 21:31:52 mvtest sshd-session[9822]: Failed password for root from 192.168.11.218 port 42218 ssh2
+Dec 04 21:31:53 mvtest sshd-session[9822]: Connection closed by authenticating user root 192.168.11.218 port 42218 [preauth]
+Dec 04 21:31:53 mvtest sshd-session[9827]: Invalid user faux_user from 192.168.11.218 port 42230
+Dec 04 21:31:53 mvtest sshd-session[9827]: pam_unix(sshd:auth): check pass; user unknown
+Dec 04 21:31:53 mvtest sshd-session[9827]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.11.218
+Dec 04 21:31:55 mvtest sshd-session[9827]: Failed password for invalid user faux_user from 192.168.11.218 port 42230 ssh2
+Dec 04 21:31:55 mvtest sshd-session[9827]: Connection closed by invalid user faux_user 192.168.11.218 port 42230 [preauth]
+Dec 04 21:31:55 mvtest sshd[1381]: srclimit_penalise: 192.168.11.218/32: activating ipv4 penalty of 17 seconds for penalty: failed authentication
+Dec 04 21:31:55 mvtest sshd[1381]: drop connection #0 from [192.168.11.218]:42240 on [192.168.11.218]:22 penalty: failed authentication
+Dec 04 21:31:55 mvtest sshd[1381]: drop connection #0 from [192.168.11.218]:42242 on [192.168.11.218]:22 penalty: failed authentication
+Dec 04 21:31:55 mvtest sshd[1381]: drop connection #0 from [192.168.11.218]:42244 on [192.168.11.218]:22 penalty: failed authentication
+Dec 04 21:31:55 mvtest sshd[1381]: drop connection #0 from [192.168.11.218]:42250 on [192.168.11.218]:22 penalty: failed authentication
+Dec 04 21:31:55 mvtest sshd[1381]: drop connection #0 from [192.168.11.218]:42258 on [192.168.11.218]:22 penalty: failed authentication
+Dec 04 21:31:55 mvtest sshd[1381]: drop connection #0 from [192.168.11.218]:42274 on [192.168.11.218]:22 penalty: failed authentication
+Dec 04 21:31:55 mvtest sshd[1381]: drop connection #0 from [192.168.11.218]:42278 on [192.168.11.218]:22 penalty: failed authentication
+-- Boot 4ea64461c8bf47359f3dffea48bd879a --
+Dec 05 15:22:43 mvtest systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Dec 05 15:22:43 mvtest sshd[1358]: Server listening on 0.0.0.0 port 22.
+Dec 05 15:22:43 mvtest sshd[1358]: Server listening on :: port 22.
+Dec 05 15:22:43 mvtest systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+-- Boot 6b29870d8c5d4ecf88b6b50e545a32d5 --
+Dec 06 13:11:10 mvtest systemd[1]: Starting ssh.service - OpenBSD Secure Shell server...
+Dec 06 13:11:10 mvtest sshd[1556]: Server listening on 0.0.0.0 port 22.
+Dec 06 13:11:10 mvtest sshd[1556]: Server listening on :: port 22.
+Dec 06 13:11:10 mvtest systemd[1]: Started ssh.service - OpenBSD Secure Shell server.
+Dec 06 13:11:57 mvtest gnome-shell[4086]: libEGL warning: DRI3 error: Could not get DRI3 device
+Dec 06 13:11:57 mvtest gnome-shell[4086]: libEGL warning: Ensure your X server supports DRI3 to get accelerated rendering
+Dec 06 13:11:57 mvtest systemd[2603]: Started ptyxis-spawn-1d6ea832-ffde-40ec-a189-27e0ee6e9785.scope - [systemd-run] /usr/bin/bash.
+Dec 06 13:11:58 mvtest gnome-shell[2949]: Invalid sequence for VSYNC frame info
+Dec 06 13:12:03 mvtest systemd[1]: systemd-timedated.service: Deactivated successfully.
+Dec 06 13:12:03 mvtest systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+Dec 06 13:12:03 mvtest systemd[1]: systemd-localed.service: Deactivated successfully.
+Dec 06 13:12:05 mvtest kernel: clocksource: Long readout interval, skipping watchdog check: cs_nsec: 1034948612 wd_nsec: 1034948663
+Dec 06 13:12:24 mvtest geoclue[2372]: Service not used for 60 seconds. Shutting down..
+Dec 06 13:12:24 mvtest systemd[1]: geoclue.service: Deactivated successfully.
+Dec 06 13:12:29 mvtest chronyd[1361]: Selected source 141.144.246.224 (0.ubuntu.pool.ntp.org)
+Dec 06 13:13:48 mvtest kernel: clocksource: Long readout interval, skipping watchdog check: cs_nsec: 2120306725 wd_nsec: 2120306705
+Dec 06 13:14:51 mvtest systemd[2603]: Started snap.firefox.firefox-f77a0753-4be6-45ca-b153-159682bf06f3.scope.
+Dec 06 13:14:51 mvtest systemd[1]: tmp-snap\x2dprivate\x2dtmp-snap.rootfs_rNweu0.mount: Deactivated successfully.
+Dec 06 13:14:51 mvtest firefox_firefox.desktop[4231]: update.go:193: cannot change mount namespace according to change mount (/var/lib/snapd/hostfs/usr/local/share/doc /usr/local/share/doc none bind,ro 0 0): cannot write to "/var/lib/snapd/hostfs/usr/local/share/doc" because it would affect the host in "/var/lib/snapd"
+Dec 06 13:14:51 mvtest firefox_firefox.desktop[4231]: update.go:193: cannot change mount namespace according to change mount (/var/lib/snapd/hostfs/usr/share/gimp/2.0/help /usr/share/gimp/2.0/help none bind,ro 0 0): cannot write to "/var/lib/snapd/hostfs/usr/share/gimp/2.0/help" because it would affect the host in "/var/lib/snapd"
+Dec 06 13:14:51 mvtest firefox_firefox.desktop[4231]: update.go:193: cannot change mount namespace according to change mount (/var/lib/snapd/hostfs/usr/share/gtk-doc /usr/share/gtk-doc none bind,ro 0 0): cannot write to "/var/lib/snapd/hostfs/usr/share/gtk-doc" because it would affect the host in "/var/lib/snapd"
+Dec 06 13:14:51 mvtest firefox_firefox.desktop[4231]: update.go:193: cannot change mount namespace according to change mount (/var/lib/snapd/hostfs/usr/share/libreoffice/help /usr/share/libreoffice/help none bind,ro 0 0): cannot write to "/var/lib/snapd/hostfs/usr/share/libreoffice/help" because it would affect the host in "/var/lib/snapd"
+Dec 06 13:14:51 mvtest firefox_firefox.desktop[4231]: update.go:193: cannot change mount namespace according to change mount (/var/lib/snapd/hostfs/usr/share/sphinx_rtd_theme /usr/share/sphinx_rtd_theme none bind,ro 0 0): cannot write to "/var/lib/snapd/hostfs/usr/share/sphinx_rtd_theme" because it would affect the host in "/var/lib/snapd"
+Dec 06 13:14:51 mvtest firefox_firefox.desktop[4231]: update.go:193: cannot change mount namespace according to change mount (/var/lib/snapd/hostfs/usr/share/xubuntu-docs /usr/share/xubuntu-docs none bind,ro 0 0): cannot write to "/var/lib/snapd/hostfs/usr/share/xubuntu-docs" because it would affect the host in "/var/lib/snapd"
+Dec 06 13:14:53 mvtest firefox[4202]: Not loading module "atk-bridge": The functionality is provided by GTK natively. Please try to not load it.
+Dec 06 13:14:55 mvtest dbus-daemon[1183]: [system] Activating via systemd: service name='org.freedesktop.timedate1' unit='dbus-org.freedesktop.timedate1.service' requested by ':1.116' (uid=1000 pid=4202 comm="/snap/firefox/8763/usr/lib/firefox/firefox" label="snap.firefox.firefox (enforce)")
+Dec 06 13:14:55 mvtest systemd[1]: Starting systemd-timedated.service - Time & Date Service...
+Dec 06 13:14:55 mvtest systemd[1]: Started systemd-timedated.service - Time & Date Service.
+Dec 06 13:14:55 mvtest dbus-daemon[1183]: [system] Successfully activated service 'org.freedesktop.timedate1'
+Dec 06 13:14:55 mvtest kernel: audit: type=1400 audit(1796562895.840:263): apparmor="DENIED" operation="open" class="file" profile="snap.firefox.firefox" name="/etc/vulkan/implicit_layer.d/" pid=4322 comm="glxtest" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+Dec 06 13:14:55 mvtest kernel: audit: type=1400 audit(1796562895.842:264): apparmor="DENIED" operation="open" class="file" profile="snap.firefox.firefox" name="/etc/vulkan/implicit_layer.d/" pid=4322 comm="glxtest" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+Dec 06 13:14:55 mvtest kernel: audit: type=1400 audit(1796562895.842:265): apparmor="DENIED" operation="open" class="file" profile="snap.firefox.firefox" name="/etc/vulkan/icd.d/" pid=4322 comm="glxtest" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+Dec 06 13:14:56 mvtest kernel: audit: type=1400 audit(1796562896.310:266): apparmor="DENIED" operation="open" class="file" profile="snap.firefox.firefox" name="/etc/vulkan/icd.d/" pid=4322 comm="glxtest" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+Dec 06 13:14:56 mvtest kernel: audit: type=1400 audit(1796562896.349:267): apparmor="DENIED" operation="open" class="file" profile="snap.firefox.firefox" name="/etc/vulkan/implicit_layer.d/" pid=4322 comm="glxtest" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+Dec 06 13:14:56 mvtest kernel: audit: type=1400 audit(1796562896.349:268): apparmor="DENIED" operation="open" class="file" profile="snap.firefox.firefox" name="/etc/vulkan/implicit_layer.d/" pid=4322 comm="glxtest" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+Dec 06 13:14:56 mvtest kernel: audit: type=1400 audit(1796562896.349:269): apparmor="DENIED" operation="open" class="file" profile="snap.firefox.firefox" name="/etc/vulkan/icd.d/" pid=4322 comm="glxtest" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+Dec 06 13:14:56 mvtest kernel: audit: type=1400 audit(1796562896.351:270): apparmor="DENIED" operation="open" class="file" profile="snap.firefox.firefox" name="/etc/vulkan/implicit_layer.d/" pid=4322 comm="glxtest" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+Dec 06 13:14:56 mvtest kernel: audit: type=1400 audit(1796562896.351:271): apparmor="DENIED" operation="open" class="file" profile="snap.firefox.firefox" name="/etc/vulkan/implicit_layer.d/" pid=4322 comm="glxtest" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+Dec 06 13:14:56 mvtest kernel: audit: type=1400 audit(1796562896.351:272): apparmor="DENIED" operation="open" class="file" profile="snap.firefox.firefox" name="/etc/vulkan/implicit_layer.d/" pid=4322 comm="glxtest" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+Dec 06 13:14:58 mvtest rtkit-daemon[1696]: Successfully made thread 4443 of process 4202 owned by '1000' RT at priority 10.
+Dec 06 13:14:58 mvtest gnome-shell[2949]: Failed to get app ID for snap 'firefox' app 'firefox': Operation was cancelled at pid 4202
+Dec 06 13:14:58 mvtest dbus-daemon[2636]: [session uid=1000 pid=2636 pidfd=5] Activating service name='io.snapcraft.Settings' requested by ':1.107' (uid=1000 pid=4470 comm="dbus-send --print-reply=literal --session --dest=i" label="snap.firefox.firefox (enforce)")
+Dec 06 13:14:58 mvtest dbus-daemon[2636]: [session uid=1000 pid=2636 pidfd=5] Successfully activated service 'io.snapcraft.Settings'
+Dec 06 13:14:59 mvtest io.snapcraft.Settings[4473]: userd.go:93: Starting snap userd
+Dec 06 13:15:20 mvtest systemd[1]: anacron.service - Run anacron jobs skipped, unmet condition check ConditionACPower=true
+Dec 06 13:15:27 mvtest systemd[1]: systemd-timedated.service: Deactivated successfully.
+Dec 06 13:16:12 mvtest systemd[1]: Starting update-notifier-download.service - Download data for packages that failed at package install time...
+Dec 06 13:16:13 mvtest systemd[1]: update-notifier-download.service: Deactivated successfully.
+Dec 06 13:16:13 mvtest systemd[1]: Finished update-notifier-download.service - Download data for packages that failed at package install time.
+Dec 06 13:16:14 mvtest dbus-daemon[1183]: [system] Activating via systemd: service name='org.freedesktop.timedate1' unit='dbus-org.freedesktop.timedate1.service' requested by ':1.21' (uid=0 pid=1213 comm="/snap/snapd/current/usr/lib/snapd/snapd" label="unconfined")
+Dec 06 13:16:14 mvtest systemd[1]: Starting systemd-timedated.service - Time & Date Service...
+Dec 06 13:16:14 mvtest systemd[1]: Started systemd-timedated.service - Time & Date Service.
+Dec 06 13:16:14 mvtest dbus-daemon[1183]: [system] Successfully activated service 'org.freedesktop.timedate1'
+Dec 06 13:16:18 mvtest snapd[1213]: storehelpers.go:937: cannot refresh: snap has no updates available: "bare", "core24", "desktop-security-center", "firefox", "firmware-updater", "gnome-46-2404", "gtk-common-themes", "hwctl", "mesa-2404", "prompting-client", "snap-store", "snapd", "snapd-desktop-integration"
+Dec 06 13:16:20 mvtest systemd[2603]: ubuntu-insights-collect.service: unit configures an IP firewall, but not running as root.
+Dec 06 13:16:20 mvtest systemd[2603]: ubuntu-insights-collect.service: (This warning is only shown for the first unit using IP firewalling.)
+Dec 06 13:16:20 mvtest systemd[2603]: Starting ubuntu-insights-collect.service - "Collect platform report using Ubuntu Insights while respecting consent"...
+Dec 06 13:16:20 mvtest kernel: kauditd_printk_skb: 4 callbacks suppressed
+Dec 06 13:16:20 mvtest kernel: audit: type=1400 audit(1796562980.552:277): apparmor="AUDIT" operation="userns_create" class="namespace" info="Userns create - transitioning profile" profile="unconfined" pid=5325 comm="(ubuntu-insigh)" requested="userns_create" target="unprivileged_userns" execpath="/usr/lib/systemd/systemd-executor"
+Dec 06 13:16:20 mvtest kernel: audit: type=1400 audit(1796562980.555:278): apparmor="DENIED" operation="capable" class="cap" profile="unprivileged_userns" pid=5325 comm="(ubuntu-insigh)" capability=21  capname="sys_admin"
+Dec 06 13:16:20 mvtest kernel: audit: type=1400 audit(1796562980.652:279): apparmor="DENIED" operation="getattr" class="file" info="Failed name lookup - disconnected path" error=-13 profile="unprivileged_userns" name="" pid=5333 comm="systemd-detect-" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]: {
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:   "insightsVersion": "0.9.3ubuntu",
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:   "collectionTime": 1796562980,
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:   "systemInfo": {
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:     "hardware": {
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:       "product": {
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:         "family": "Virtual Machine",
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:         "name": "VirtualBox",
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:         "vendor": "innotek GmbH"
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:       },
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:       "cpu": {
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:         "name": "13th Gen Intel(R) Core(TM) i5-1345U",
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:         "vendor": "GenuineIntel",
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:         "architecture": "x86_64",
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:         "cpus": 4,
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:         "sockets": 1,
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:         "coresPerSocket": 4,
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:         "threadsPerCore": 1
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:       },
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:       "gpus": [
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:         {
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:           "device": "0x0405",
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:           "vendor": "0x15ad",
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:           "driver": "vmwgfx"
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:         }
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:       ],
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:       "memory": {
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:         "size": 3398
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:       },
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:       "disks": [
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:         {
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:           "size": 21094,
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:           "type": "disk",
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:           "children": [
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:             {
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:               "size": 1,
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:               "type": "part"
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:             },
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:             {
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:               "size": 21094,
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:               "type": "part"
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:             }
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:           ]
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:         }
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:       ],
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:       "screens": [
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:         {
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:           "physicalResolution": "1280x800",
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:           "refreshRate": "60.00"
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:         }
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:       ]
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:     },
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:     "software": {
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:       "os": {
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:         "family": "linux",
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:         "distribution": "Ubuntu",
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:         "version": "26.04"
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:       },
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:       "timezone": "UTC",
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:       "language": "en_US",
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:       "bios": {
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:         "vendor": "innotek GmbH",
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:         "version": "VirtualBox"
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:       }
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:     },
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:     "platform": {
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:       "desktop": {
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:         "desktopEnvironment": "ubuntu:GNOME",
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:         "sessionName": "ubuntu",
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:         "sessionType": "wayland"
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:       }
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:     }
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]:   }
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]: }
+Dec 06 13:16:22 mvtest ubuntu-insights[5325]: 2026/12/06 13:16:22 ERROR failed to collect insights: insights write failed: report already exists for this period
+Dec 06 13:16:22 mvtest systemd[2603]: Finished ubuntu-insights-collect.service - "Collect platform report using Ubuntu Insights while respecting consent".
+Dec 06 13:16:22 mvtest systemd[2603]: ubuntu-insights-collect.service: Consumed 1.320s CPU time over 2.094s wall clock time, 56.2M memory peak.
+Dec 06 13:16:44 mvtest systemd[1]: systemd-timedated.service: Deactivated successfully.
+Dec 06 13:16:44 mvtest systemd[1]: apt-daily.service - Daily apt download activities skipped, unmet condition check ConditionACPower=true
+Dec 06 13:17:02 mvtest CRON[5374]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Dec 06 13:17:02 mvtest CRON[5377]: (root) CMD (cd / && run-parts --report /etc/cron.hourly)
+Dec 06 13:17:02 mvtest CRON[5374]: pam_unix(cron:session): session closed for user root
+Dec 06 13:17:20 mvtest systemd[2603]: launchpadlib-cache-clean.service - Clean up old files in the Launchpadlib cache skipped, unmet condition check ConditionPathExists=/home/vboxuser/.launchpadlib/api.launchpad.net/cache
+Dec 06 13:17:54 mvtest firefox_firefox.desktop[4202]: libEGL warning: failed to get driver name for fd -1
+Dec 06 13:17:54 mvtest firefox_firefox.desktop[4202]: libEGL warning: MESA-LOADER: failed to retrieve device information
+Dec 06 13:17:54 mvtest firefox_firefox.desktop[4202]: libEGL warning: failed to get driver name for fd -1
+Dec 06 13:17:54 mvtest kernel: audit: type=1400 audit(1796563074.352:280): apparmor="DENIED" operation="open" class="file" profile="snap.firefox.firefox" name="/etc/vulkan/implicit_layer.d/" pid=4202 comm="CanvasRenderer" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+Dec 06 13:17:54 mvtest kernel: audit: type=1400 audit(1796563074.352:281): apparmor="DENIED" operation="open" class="file" profile="snap.firefox.firefox" name="/etc/vulkan/implicit_layer.d/" pid=4202 comm="CanvasRenderer" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+Dec 06 13:17:54 mvtest kernel: audit: type=1400 audit(1796563074.352:282): apparmor="DENIED" operation="open" class="file" profile="snap.firefox.firefox" name="/etc/vulkan/icd.d/" pid=4202 comm="CanvasRenderer" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+Dec 06 13:17:54 mvtest kernel: audit: type=1400 audit(1796563074.498:283): apparmor="DENIED" operation="open" class="file" profile="snap.firefox.firefox" name="/etc/vulkan/icd.d/" pid=4202 comm="CanvasRenderer" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+Dec 06 13:17:54 mvtest kernel: audit: type=1400 audit(1796563074.512:284): apparmor="DENIED" operation="open" class="file" profile="snap.firefox.firefox" name="/etc/vulkan/implicit_layer.d/" pid=4202 comm="CanvasRenderer" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+Dec 06 13:17:54 mvtest kernel: audit: type=1400 audit(1796563074.512:285): apparmor="DENIED" operation="open" class="file" profile="snap.firefox.firefox" name="/etc/vulkan/implicit_layer.d/" pid=4202 comm="CanvasRenderer" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+Dec 06 13:17:54 mvtest kernel: audit: type=1400 audit(1796563074.512:286): apparmor="DENIED" operation="open" class="file" profile="snap.firefox.firefox" name="/etc/vulkan/icd.d/" pid=4202 comm="CanvasRenderer" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+Dec 06 13:17:54 mvtest kernel: audit: type=1400 audit(1796563074.512:287): apparmor="DENIED" operation="open" class="file" profile="snap.firefox.firefox" name="/etc/vulkan/implicit_layer.d/" pid=4202 comm="CanvasRenderer" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+Dec 06 13:17:54 mvtest kernel: audit: type=1400 audit(1796563074.514:288): apparmor="DENIED" operation="open" class="file" profile="snap.firefox.firefox" name="/etc/vulkan/implicit_layer.d/" pid=4202 comm="CanvasRenderer" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+Dec 06 13:17:54 mvtest kernel: audit: type=1400 audit(1796563074.514:289): apparmor="DENIED" operation="open" class="file" profile="snap.firefox.firefox" name="/etc/vulkan/implicit_layer.d/" pid=4202 comm="CanvasRenderer" requested_mask="r" denied_mask="r" fsuid=1000 ouid=0
+Dec 06 13:17:54 mvtest firefox_firefox.desktop[4202]: MESA: error: ZINK: failed to choose pdev
+Dec 06 13:17:54 mvtest firefox_firefox.desktop[4202]: libEGL warning: egl: failed to create dri2 screen
+Dec 06 13:19:20 mvtest systemd[2603]: Starting ubuntu-insights-upload.service - "Upload collected and matured platform reports using Ubuntu Insights while respecting consent"...
+Dec 06 13:19:20 mvtest kernel: kauditd_printk_skb: 4 callbacks suppressed
+Dec 06 13:19:20 mvtest kernel: audit: type=1400 audit(1796563160.614:294): apparmor="AUDIT" operation="userns_create" class="namespace" info="Userns create - transitioning profile" profile="unconfined" pid=5404 comm="(ubuntu-insigh)" requested="userns_create" target="unprivileged_userns" execpath="/usr/lib/systemd/systemd-executor"
+Dec 06 13:19:20 mvtest kernel: audit: type=1400 audit(1796563160.621:295): apparmor="DENIED" operation="capable" class="cap" profile="unprivileged_userns" pid=5404 comm="(ubuntu-insigh)" capability=21  capname="sys_admin"
+Dec 06 13:19:20 mvtest systemd[2603]: Finished ubuntu-insights-upload.service - "Upload collected and matured platform reports using Ubuntu Insights while respecting consent".
+Dec 06 13:20:05 mvtest systemd[1]: Starting sysstat-collect.service - system activity accounting tool...
+Dec 06 13:20:05 mvtest systemd[1]: sysstat-collect.service: Deactivated successfully.
+Dec 06 13:20:05 mvtest systemd[1]: Finished sysstat-collect.service - system activity accounting tool.
+Dec 06 13:20:18 mvtest gnome-shell[2949]: Failed to get app ID for snap 'firefox' app 'firefox': Operation was cancelled at pid 4202
+Dec 06 13:20:29 mvtest kernel: hrtimer: interrupt took 3532864 ns
+Dec 06 13:24:16 mvtest kernel: clocksource: Long readout interval, skipping watchdog check: cs_nsec: 9924671742 wd_nsec: 9924671567
+Dec 06 13:24:16 mvtest rtkit-daemon[1696]: The canary thread is apparently starving. Taking action.
+Dec 06 13:24:16 mvtest rtkit-daemon[1696]: Demoting known real-time threads.
+Dec 06 13:24:16 mvtest rtkit-daemon[1696]: Successfully demoted thread 4443 of process 4202.
+Dec 06 13:24:16 mvtest rtkit-daemon[1696]: Successfully demoted thread 2965 of process 2949.
+Dec 06 13:24:16 mvtest rtkit-daemon[1696]: Successfully demoted thread 2732 of process 2643.
+Dec 06 13:24:16 mvtest rtkit-daemon[1696]: Successfully demoted thread 2643 of process 2643.
+Dec 06 13:24:16 mvtest rtkit-daemon[1696]: Successfully demoted thread 2667 of process 2645.
+Dec 06 13:24:16 mvtest rtkit-daemon[1696]: Successfully demoted thread 2645 of process 2645.
+Dec 06 13:24:16 mvtest rtkit-daemon[1696]: Successfully demoted thread 2650 of process 2637.
+Dec 06 13:24:16 mvtest rtkit-daemon[1696]: Successfully demoted thread 2637 of process 2637.
+Dec 06 13:24:16 mvtest rtkit-daemon[1696]: Demoted 8 threads.
+Dec 06 13:25:50 mvtest gnome-shell[2949]: Type GITypeInfo of property AccountsService.User::password-mode does not match return type GITypeInfo of getter get_password_mode. Falling back to slow path
+Dec 06 13:25:50 mvtest update-notifier[3125]: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+Dec 06 13:25:50 mvtest update-notifier[3125]: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+Dec 06 13:25:50 mvtest update-notifier[3125]: gtk_widget_get_scale_factor: assertion 'GTK_IS_WIDGET (widget)' failed
+Dec 06 13:25:50 mvtest gnome-shell[2949]: Cursor update failed: drmModeAtomicCommit: Invalid argument
+Dec 06 13:26:12 mvtest systemd[1]: Starting systemd-tmpfiles-clean.service - Cleanup of Temporary Directories...
+Dec 06 13:26:12 mvtest systemd[1]: systemd-tmpfiles-clean.service: Deactivated successfully.
+Dec 06 13:26:12 mvtest systemd[1]: Finished systemd-tmpfiles-clean.service - Cleanup of Temporary Directories.
+Dec 06 13:30:53 mvtest kernel: watchdog: BUG: soft lockup - CPU#0 stuck for 185s! [swapper/0:0]
+Dec 06 13:30:53 mvtest chronyd[1361]: Forward time jump detected!
+Dec 06 13:30:53 mvtest kernel: Modules linked in: snd_seq_dummy snd_hrtimer qrtr intel_rapl_msr snd_intel8x0 intel_rapl_common snd_ac97_codec ac97_bus snd_pcm intel_uncore_frequency_common intel_pmc_core pmt_telemetry snd_seq_midi pmt_discovery snd_seq_midi_event pmt_class intel_pmc_ssram_telemetry snd_rawmidi intel_vsec snd_seq rapl snd_seq_device vmwgfx snd_timer vga16fb snd i2c_piix4 drm_ttm_helper vgastate vboxguest e1000 i2c_smbus soundcore ttm joydev input_leds mac_hid binfmt_misc sch_fq_codel efi_pstore vsock_loopback vmw_vsock_virtio_transport_common vmw_vsock_vmci_transport vsock vmw_vmci hid_generic usbhid ahci hid ghash_clmulni_intel video psmouse wmi libahci serio_raw pata_acpi lp ppdev parport msr dmi_sysfs autofs4 aesni_intel
+Dec 06 13:30:53 mvtest chronyd[1361]: Can't synchronise: no selectable sources (29 unreachable sources)
+Dec 06 13:30:53 mvtest rsyslogd[1308]: rsyslogd: get tty for session '3' failed with [61]:No data available  [v8.2512.0]
+Dec 06 13:30:53 mvtest systemd[1]: systemd-oomd.service: Watchdog timeout (limit 3min)!
+Dec 06 13:30:53 mvtest kernel: CPU: 0 UID: 0 PID: 0 Comm: swapper/0 Not tainted 7.0.0-30-generic #30-Ubuntu PREEMPT(lazy) 
+Dec 06 13:30:53 mvtest rtkit-daemon[1696]: The canary thread is apparently starving. Taking action.
+Dec 06 13:30:53 mvtest systemd[1]: systemd-oomd.service: Killing process 425 (systemd-oomd) with signal SIGABRT.
+Dec 06 13:30:53 mvtest kernel: Hardware name: innotek GmbH VirtualBox/VirtualBox, BIOS VirtualBox 12/01/2006
+Dec 06 13:30:53 mvtest rtkit-daemon[1696]: Demoting known real-time threads.
+Dec 06 13:30:53 mvtest systemd[1]: Starting sysstat-collect.service - system activity accounting tool...
+Dec 06 13:30:53 mvtest kernel: RIP: 0010:pv_native_safe_halt+0xb/0x10
+Dec 06 13:30:53 mvtest rtkit-daemon[1696]: Successfully demoted thread 4443 of process 4202.
+Dec 06 13:30:53 mvtest systemd[1]: logrotate.service - Rotate log files skipped, unmet condition check ConditionACPower=true
+Dec 06 13:30:53 mvtest kernel: Code: 20 d0 e9 98 4c 01 00 0f 1f 84 00 00 00 00 00 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 eb 07 0f 00 2d a9 db 0e 00 fb f4 <c3> cc cc cc cc 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90 0f
+Dec 06 13:30:53 mvtest rtkit-daemon[1696]: Successfully demoted thread 2965 of process 2949.
+Dec 06 13:30:53 mvtest kernel: RSP: 0018:ffffffff8ce03de8 EFLAGS: 00010246
+Dec 06 13:30:53 mvtest rtkit-daemon[1696]: Successfully demoted thread 2732 of process 2643.
+Dec 06 13:30:53 mvtest kernel: RAX: 0000000000000000 RBX: 0000000000000001 RCX: 0000000000000000
+Dec 06 13:30:53 mvtest rtkit-daemon[1696]: Successfully demoted thread 2643 of process 2643.
+Dec 06 13:30:53 mvtest kernel: RDX: 0000000000000000 RSI: 0000000000000000 RDI: 0000000000000000
+Dec 06 13:30:53 mvtest rtkit-daemon[1696]: Successfully demoted thread 2667 of process 2645.
+Dec 06 13:30:53 mvtest kernel: RBP: ffffffff8ce03df0 R08: 0000000000000000 R09: 0000000000000000
+Dec 06 13:30:53 mvtest rtkit-daemon[1696]: Successfully demoted thread 2645 of process 2645.
+Dec 06 13:30:53 mvtest kernel: R10: 0000000000000000 R11: 0000000000000000 R12: ffffffff8ce134c0
+Dec 06 13:30:53 mvtest rtkit-daemon[1696]: Successfully demoted thread 2650 of process 2637.
+Dec 06 13:30:53 mvtest kernel: R13: 0000000000000000 R14: ffffffff8d82f480 R15: 0000000000000000
+Dec 06 13:30:53 mvtest rtkit-daemon[1696]: Successfully demoted thread 2637 of process 2637.
+Dec 06 13:30:53 mvtest kernel: FS:  0000000000000000(0000) GS:ffff8971ce3ff000(0000) knlGS:0000000000000000
+Dec 06 13:30:53 mvtest rtkit-daemon[1696]: Demoted 8 threads.
+Dec 06 13:30:53 mvtest kernel: CS:  0010 DS: 0000 ES: 0000 CR0: 0000000080050033
+Dec 06 13:30:53 mvtest rsyslogd[1308]: get tty for session '3' failed with [61]:No data available  [v8.2512.0]
+Dec 06 13:30:53 mvtest kernel: CR2: 00007da4455f5020 CR3: 000000000db5b003 CR4: 00000000000706f0
+Dec 06 13:30:53 mvtest kernel: Call Trace:
+Dec 06 13:30:53 mvtest kernel:  <TASK>
+Dec 06 13:30:53 mvtest kernel:  ? default_idle+0x9/0x30
+Dec 06 13:30:53 mvtest kernel:  arch_cpu_idle+0x9/0x10
+Dec 06 13:30:53 mvtest kernel:  default_idle_call+0x2f/0x130
+Dec 06 13:30:53 mvtest kernel:  cpuidle_idle_call+0x114/0x1f0
+Dec 06 13:30:53 mvtest kernel:  do_idle+0x94/0xf0
+Dec 06 13:30:53 mvtest kernel:  cpu_startup_entry+0x29/0x30
+Dec 06 13:30:53 mvtest kernel:  rest_init+0xef/0xf0
+Dec 06 13:30:53 mvtest kernel:  start_kernel+0x4b4/0x4c0
+Dec 06 13:30:53 mvtest kernel:  x86_64_start_reservations+0x24/0x30
+Dec 06 13:30:53 mvtest kernel:  x86_64_start_kernel+0x134/0x140
+Dec 06 13:30:53 mvtest kernel:  common_startup_64+0x13e/0x141
+Dec 06 13:30:53 mvtest kernel:  </TASK>
+Dec 06 13:30:53 mvtest kernel: clocksource: Long readout interval, skipping watchdog check: cs_nsec: 195691260299 wd_nsec: 195691259028
+Dec 06 13:30:53 mvtest CRON[5573]: pam_unix(cron:session): session opened for user root(uid=0) by root(uid=0)
+Dec 06 13:30:53 mvtest CRON[5579]: (root) CMD (if [ -x /etc/init.d/anacron ] && ! [ -d /run/systemd/system ]; then exec /usr/sbin/invoke-rc.d anacron start >/dev/null; fi)
+Dec 06 13:30:53 mvtest CRON[5573]: pam_unix(cron:session): session closed for user root
+Dec 06 13:30:53 mvtest systemd[1]: sysstat-collect.service: Deactivated successfully.
+Dec 06 13:30:53 mvtest systemd[1]: Finished sysstat-collect.service - system activity accounting tool.
+Dec 06 13:30:54 mvtest systemd[1]: systemd-oomd.service: Main process exited, code=dumped, status=6/ABRT
+Dec 06 13:30:54 mvtest systemd[1]: systemd-oomd.service: Failed with result 'watchdog'.
+Dec 06 13:30:54 mvtest systemd[1]: systemd-oomd.service: Scheduled restart job, restart counter is at 1.
+Dec 06 13:30:54 mvtest systemd[1]: Starting systemd-oomd.service - Userspace Out-Of-Memory (OOM) Killer...
+Dec 06 13:30:54 mvtest systemd-oomd[5598]: No swap; memory pressure usage will be degraded
+Dec 06 13:30:54 mvtest systemd[1]: Started systemd-oomd.service - Userspace Out-Of-Memory (OOM) Killer.
+Dec 06 13:31:24 mvtest kernel: workqueue: blk_mq_run_work_fn hogged CPU for >10000us 35 times, consider switching to WQ_UNBOUND
+Dec 06 13:33:04 mvtest chronyd[1361]: Selected source 85.163.168.227 (0.ubuntu.pool.ntp.org)
+Dec 06 13:33:22 mvtest gnome-shell[2949]: Cursor update failed: drmModeAtomicCommit: Invalid argument
+Dec 06 13:33:27 mvtest dbus-daemon[1183]: [system] Activating via systemd: service name='net.reactivated.Fprint' unit='fprintd.service' requested by ':1.79' (uid=1000 pid=2949 comm="/usr/bin/gnome-shell --mode=ubuntu" label="unconfined")
+Dec 06 13:33:27 mvtest systemd[1]: Starting fprintd.service - Fingerprint Authentication Daemon...
+Dec 06 13:33:27 mvtest gnome-shell[2949]: Gio.DBusError: GDBus.Error:org.freedesktop.DBus.Error.Failed: Set global engine failed: Operation was cancelled
+                                          
+                                          (No stack trace)
+Dec 06 13:33:27 mvtest dbus-daemon[1183]: [system] Successfully activated service 'net.reactivated.Fprint'
+Dec 06 13:33:27 mvtest systemd[1]: Started fprintd.service - Fingerprint Authentication Daemon.
+Dec 06 13:33:30 mvtest gdm-password][5706]: gkr-pam: unlocked login keyring
+Dec 06 13:33:31 mvtest dbus-daemon[2636]: [session uid=1000 pid=2636 pidfd=5] Activating service name='org.freedesktop.FileManager1' requested by ':1.24' (uid=1000 pid=2949 comm="/usr/bin/gnome-shell --mode=ubuntu" label="unconfined")
+Dec 06 13:33:31 mvtest gnome-shell[2949]: Launching DING process
+Dec 06 13:33:31 mvtest org.gnome.Nautilus[5741]: Connecting to org.freedesktop.Tracker3.Miner.Files
+Dec 06 13:33:31 mvtest dbus-daemon[2636]: [session uid=1000 pid=2636 pidfd=5] Successfully activated service 'org.freedesktop.FileManager1'
+Dec 06 13:33:32 mvtest gnome-shell[2949]: DING: Detected async api for thumbnails
+Dec 06 13:33:32 mvtest gnome-shell[2949]: DING: ** Message: 13:33:32.921: Connecting to org.freedesktop.Tracker3.Miner.Files
+Dec 06 13:33:32 mvtest gnome-shell[2949]: DING: GNOME nautilus 50.2.2
+Dec 06 13:33:33 mvtest gnome-shell[2949]: DING: DBus interface for Switcheroo control (net.hadess.SwitcherooControl) is now available.
+Dec 06 13:33:33 mvtest gnome-shell[2949]: DING: DBus interface for Gvfs daemon (org.gtk.vfs.Metadata) is now available.
+Dec 06 13:33:33 mvtest gnome-shell[2949]: DING: DBus interface for Nautilus (org.gnome.Nautilus.FileOperations2) is now available.
+Dec 06 13:33:33 mvtest gnome-shell[2949]: DING: DBus interface for Nautilus (org.freedesktop.FileManager1) is now available.
+Dec 06 13:33:33 mvtest gnome-shell[2949]: Received notification for window. 0 notifications remaining.
+Dec 06 13:33:37 mvtest systemd[1]: Starting fwupd-refresh.service - Refresh fwupd metadata and update motd...
+Dec 06 13:33:37 mvtest dbus-daemon[1183]: [system] Activating via systemd: service name='org.freedesktop.fwupd' unit='fwupd.service' requested by ':1.134' (uid=982 pid=5832 comm="/usr/bin/fwupdmgr refresh" label="unconfined")
+Dec 06 13:33:37 mvtest systemd[1]: Starting modprobe@sd_mod.service - Load Kernel Module sd_mod...
+Dec 06 13:33:37 mvtest systemd[1]: modprobe@sd_mod.service: Deactivated successfully.
+Dec 06 13:33:37 mvtest systemd[1]: Finished modprobe@sd_mod.service - Load Kernel Module sd_mod.
+Dec 06 13:33:37 mvtest systemd[1]: Starting fwupd.service - Firmware update daemon...
+Dec 06 13:33:38 mvtest dbus-daemon[1183]: [system] Activating via systemd: service name='org.bluez' unit='dbus-org.bluez.service' requested by ':1.136' (uid=0 pid=5847 comm="/usr/libexec/fwupd/fwupd" label="unconfined")
+Dec 06 13:33:38 mvtest systemd[1]: bluetooth.service - Bluetooth service skipped, unmet condition check ConditionPathIsDirectory=/sys/class/bluetooth
+Dec 06 13:33:40 mvtest fwupd[5847]: 13:33:40.790 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:01.1/ata1/host0/target0:0:0/0:0:0:0/block/sr0: failed to subclass open: failed to open /dev/sr0: No medium found
+Dec 06 13:33:40 mvtest fwupd[5847]: 13:33:40.861 FuEngine             failed to add device /sys/devices/pci0000:00/0000:00:01.1/ata1/host0/target0:0:0/0:0:0:0/block/sr0: failed to subclass open: failed to open /dev/sr0: No medium found
+Dec 06 13:33:41 mvtest fwupd[5847]: 13:33:41.065 FuMain               fwupd 2.1.1 ready for requests (locale en_US.UTF-8)
+Dec 06 13:33:41 mvtest dbus-daemon[1183]: [system] Successfully activated service 'org.freedesktop.fwupd'
+Dec 06 13:33:41 mvtest systemd[1]: Started fwupd.service - Firmware update daemon.
+Dec 06 13:33:41 mvtest fwupdmgr[5832]: Updating lvfs
+Dec 06 13:33:47 mvtest systemd[1]: anacron.service - Run anacron jobs skipped, unmet condition check ConditionACPower=true
+Dec 06 13:33:58 mvtest systemd[1]: fprintd.service: Deactivated successfully.
+Dec 06 13:34:03 mvtest dbus-daemon[1183]: [system] Failed to activate service 'org.bluez': timed out (service_start_timeout=25000ms)
+Dec 06 13:34:07 mvtest chronyd[1361]: Selected source 141.144.246.224 (0.ubuntu.pool.ntp.org)
+Dec 06 13:34:11 mvtest fwupdmgr[5832]: Successfully downloaded new metadata:
+Dec 06 13:34:11 mvtest fwupdmgr[5832]:  • No devices are updatable
+Dec 06 13:34:11 mvtest systemd[1]: fwupd-refresh.service: Deactivated successfully.
+Dec 06 13:34:11 mvtest systemd[1]: Finished fwupd-refresh.service - Refresh fwupd metadata and update motd.
+Dec 06 13:36:18 mvtest NetworkManager[1358]: <info>  [1796564178.6312] manager: NetworkManager state is now CONNECTED_SITE
+Dec 06 13:36:18 mvtest dbus-daemon[1183]: [system] Activating via systemd: service name='org.freedesktop.nm_dispatcher' unit='dbus-org.freedesktop.nm-dispatcher.service' requested by ':1.10' (uid=0 pid=1358 comm="/usr/sbin/NetworkManager --no-daemon" label="unconfined")
+Dec 06 13:36:18 mvtest systemd[1]: Starting NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service...
+Dec 06 13:36:18 mvtest dbus-daemon[1183]: [system] Successfully activated service 'org.freedesktop.nm_dispatcher'
+Dec 06 13:36:18 mvtest systemd[1]: Started NetworkManager-dispatcher.service - Network Manager Script Dispatcher Service.
+Dec 06 13:36:19 mvtest NetworkManager[1358]: <info>  [1796564179.0713] manager: NetworkManager state is now CONNECTED_GLOBAL
+Dec 06 13:36:29 mvtest systemd[1]: NetworkManager-dispatcher.service: Deactivated successfully.
+Dec 06 13:37:46 mvtest sudo[5975]: pam_unix(sudo:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+Dec 06 13:37:46 mvtest sudo[5975]: vboxuser : TTY=/dev/pts/0 ; PWD=/home/vboxuser ; USER=root ; COMMAND=/usr/bin/journalctl -u ssh -n 300 --no-pager
+Dec 06 13:37:47 mvtest sudo[5975]: pam_unix(sudo:session): session closed for user root
+Dec 06 13:37:47 mvtest sudo[5984]: pam_unix(sudo:session): session opened for user root(uid=0) by vboxuser(uid=1000)
+Dec 06 13:37:47 mvtest sudo[5984]: vboxuser : TTY=/dev/pts/0 ; PWD=/home/vboxuser ; USER=root ; COMMAND=/usr/bin/journalctl -n 300 --no-pager
