@@ -1,16 +1,16 @@
-# LogHub : gestion et analyse de logs avec SQL et Python
+#LogHub : gestion et analyse de logs avec SQL et Python
 
 Projet réalisé dans le cadre du module **SQL et Python**.
 
-## En une phrase
+##En une phrase
 
 LogHub lit des fichiers de logs (Nginx et SSH), les range proprement dans une base **MySQL**, puis les analyse en **SQL** pour repérer automatiquement des comportements anormaux (attaques, pannes).
 
-## Pourquoi ce projet ?
+##Pourquoi ce projet ?
 
 Un serveur écrit des milliers de lignes de logs par heure. Dans un fichier texte, elles sont impossibles à exploiter à la main. En les stockant dans une base de données, on peut les compter, les trier, les comparer et détecter des anomalies en quelques requêtes.
 
-## Comment ça marche
+##Comment ça marche
 
 ```
 Fichiers de logs  ->  Parseur Python  ->  Base MySQL  ->  Analyses SQL  ->  Alertes
@@ -62,13 +62,13 @@ Fichiers de logs  ->  Parseur Python  ->  Base MySQL  ->  Analyses SQL  ->  Aler
 
 Liens : un service émet plusieurs logs ; un fichier contient plusieurs logs et plusieurs lignes rejetées.
 
-## Installation
+##Installation
 
 **1. Préparer MySQL** (dans MySQL Workbench) :
 
 ```sql
 CREATE DATABASE loghub CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-CREATE USER 'loghub_user'@'localhost' IDENTIFIED BY 'VOTRE_MOT_DE_PASSE';
+CREATE USER 'loghub_user'@'localhost' IDENTIFIED BY 'ITIRC';
 GRANT ALL PRIVILEGES ON loghub.* TO 'loghub_user'@'localhost';
 FLUSH PRIVILEGES;
 ```
@@ -81,7 +81,7 @@ python -m pip install mysql-connector-python pytest
 
 **3. Configurer la connexion** : dans `db.py`, mettre le mot de passe choisi à l'étape 1 (ou le définir avec la variable d'environnement `LOGHUB_PASSWORD`). Ne jamais publier un vrai mot de passe sur GitHub.
 
-## Utilisation
+##Utilisation
 
 Toutes les commandes se lancent depuis le dossier du projet.
 
@@ -103,7 +103,7 @@ python verifier_logs.py                   # contrôle des logs sans MySQL
 pytest                                    # lance les tests
 ```
 
-## Résultats attendus avec les logs fournis
+##Résultats attendus avec les logs fournis
 
 Après l'import : **5 645 logs** dans la base et **6 lignes rejetées**.
 
@@ -118,41 +118,41 @@ Relancer un import affiche `Fichier déjà importé` : le même fichier ne peut 
 | Scanner web | 2 adresses IP qui testent des pages comme `/.env` ou `/wp-login.php` |
 | Force brute web | 89 mots de passe refusés sur `/api/login` depuis une même IP |
 
-## Ce qui garantit la fiabilité des données
+##Ce qui garantit la fiabilité des données
 
 - **Pas de doublons** : chaque fichier est identifié par son empreinte SHA-256.
 - **Tout ou rien** : si l'import échoue au milieu, rien n'est enregistré (transaction).
 - **Lignes illisibles conservées** : elles vont dans `logs_rejetes` au lieu d'être perdues.
 - **Requêtes sécurisées** : les valeurs sont passées en paramètres, ce qui évite l'injection SQL.
 
-## Compétences mises en pratique
+##Compétences mises en pratique
 
 - **SQL** : création de tables et d'index, clés étrangères, jointures, regroupements (`GROUP BY`, `HAVING`), fonctions de fenêtre (`LAG`, `ROW_NUMBER`), vue, transactions.
 - **Python** : expressions régulières, lecture de fichiers, connexion à une base, requêtes paramétrées, gestion d'erreurs, ligne de commande (`argparse`), tests (`pytest`).
 
-## Avancement
+##Avancement
 
 - [x] Environnement et structure du projet
 - [x] Schéma de la base de données
 - [x] Parseurs de logs Nginx et SSH, avec tests
 - [x] Import dans MySQL (sans doublon, tout ou rien)
 - [x] Logs réels issus d'une machine virtuelle
-- [x] Analyses SQL
-- [x] Alertes automatiques
+- [ ] Analyses SQL
+- [ ] Alertes automatiques
 - [ ] Graphiques (`rapport.py`)
 - [ ] Mesures de performance (avec et sans index)
 - [ ] Rapport écrit et soutenance
 
-## Limites et pistes d'amélioration
+##Limites et pistes d'amélioration
 
 - Les seuils des alertes (20 échecs, 10 erreurs...) sont fixes : on pourrait les rendre configurables.
 - L'import se fait fichier par fichier : on pourrait le rendre automatique et continu.
 - Un tableau de bord (Streamlit) permettrait de visualiser les résultats en direct.
 - Pour de très gros volumes, il faudrait partitionner la table `logs` ou changer de moteur de base.
 
-## Équipe
+##Équipe
 
-- Nom 1 : ...
-- Nom 2 : ...
+- Nom 1 : OFKIRE IBRAHIM
+- Nom 2 : LHMAIME YASSINE
 
-Module SQL et Python, encadré par : ...
+Module SQL et Python, encadré par : M.BOKSIM
