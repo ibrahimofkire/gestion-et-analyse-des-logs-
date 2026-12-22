@@ -1,0 +1,42 @@
+def lire_ligne(ligne):
+
+    parties = ligne.split('"')
+    
+    debut = parties[0].split()
+    requete = parties[1].split("/",1)
+    reponse = parties[2].split()
+    
+
+    date_et_heure=debut[3].replace("[","")    
+    morceaux =  date_et_heure.split(":", 1)           
+
+    infos = {
+        "ip": debut[0],
+        "date": morceaux[0],
+        "heure": morceaux[1],
+        "methode":requete[0],
+        "protocole":requete[1],
+        "code": reponse[0],
+        "navigateur": parties[5],
+        }
+    return infos
+
+logs = []
+fichier= open("C:/Users/yassi/Downloads/access_web.log", "r") 
+
+for ligne in fichier:
+        infos = lire_ligne(ligne.strip())
+        logs.append(infos)
+
+for i, log in range(len(logs)):
+    if i == 10:
+        break
+
+    print("IP :", log["ip"])
+    print("Date :", log["date"])
+    print("Heure :", log["heure"])
+    print("Méthode :", log["methode"])
+    print("Protocole :", log["protocole"])
+    print("Code :", log["code"])
+    print("Navigateur :", log["navigateur"])
+    print("--------------------")
