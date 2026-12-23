@@ -402,7 +402,6 @@
 192.168.11.218 - - [23/Dec/2026:22:04:37 +0000] "POST /index.html HTTP/1.1" 404 162 "-" "Mozilla/5.0 (X11; Linux x86_64)"
 192.168.11.218 - - [23/Dec/2026:22:04:38 +0000] "GET /page-inexistante HTTP/1.1" 404 162 "-" "curl/8.4.0"
 192.168.11.218 - - [23/Dec/2026:22:04:39 +0000] "GET / HTTP/1.1" 200 409 "-" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:154.0) Gecko/20100101 Firefox/154.0"
-
 192.168.11.218 - - [23/Dec/2026:22:05:30 +0000] "GET /admin HTTP/1.1" 404 162 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
 192.168.11.218 - - [23/Dec/2026:22:05:31 +0000] "POST /index.html HTTP/1.1" 404 162 "-" "Mozilla/5.0 (X11; Linux x86_64)"
 192.168.11.218 - - [23/Dec/2026:22:05:32 +0000] "GET /page-inexistante HTTP/1.1" 404 162 "-" "curl/8.4.0"
