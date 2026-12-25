@@ -4,7 +4,7 @@ Projet réalisé dans le cadre du module **SQL et Python**.
 
 ##En une phrase
 
-LogHub lit des fichiers de logs (Nginx et SSH), les range proprement dans une base **MySQL**, puis les analyse en **SQL** pour repérer automatiquement des comportements anormaux (attaques, pannes).
+LogHub lit des fichiers de logs (Nginx ), les range proprement dans une base **MySQL**, puis les analyse en **SQL** pour repérer automatiquement des comportements anormaux (attaques, pannes).
 
 ##Pourquoi ce projet ?
 
@@ -31,7 +31,7 @@ Fichiers de logs  ->  Parseur Python  ->  Base MySQL  ->  Analyses SQL  ->  Aler
 | MySQL 8.0+ | Stockage et analyse des données |
 | `mysql-connector-python` | Connexion entre Python et MySQL |
 | `pytest` | Tests automatiques du parseur |
-| Machine virtuelle Ubuntu (Nginx + SSH) | Source des logs réels |
+| Machine virtuelle Ubuntu (Nginx ) | Source des logs réels |
 
 ## Contenu du projet
 
