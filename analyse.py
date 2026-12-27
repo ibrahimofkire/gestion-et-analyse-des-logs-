@@ -10,7 +10,7 @@ MENU=f"""
 4.Voir les Requetes ou la methoe HTTP n'est pas autorisée  
 5.Voir Classamant des client HTTP qui sont les plus succes
 6.Voir Classamant des client HTTP qui ont des resoussources introuvables
-7.Voir Classamant des client HTTP qui ont HTTP non autorisée
+7.Voir Classamant des client HTTP qui ont methode HTTP non autorisée
 """
 def consultation_des_logs(logs):  
   while(True):
