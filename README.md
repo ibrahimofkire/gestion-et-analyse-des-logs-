@@ -1,158 +1,106 @@
-#LogHub : gestion et analyse de logs avec SQL et Python
+ gestion et analyse de logs avec SQL et Python
 
 Projet réalisé dans le cadre du module **SQL et Python**.
 
-##En une phrase
+LogHub extrait les informations de logs HTTP, les analyse en Python et les stocke dans une base MySQL.
 
-LogHub lit des fichiers de logs (Nginx ), les range proprement dans une base **MySQL**, puis les analyse en **SQL** pour repérer automatiquement des comportements anormaux (attaques, pannes).
+## Fonctionnalités
 
-##Pourquoi ce projet ?
+**Python (menus en console)**
+- Consultation détaillée d'une requête
+- Filtrage des requêtes par code HTTP (200, 404, 405)
+- Classement des clients HTTP par catégorie
+- Pourcentages de requêtes réussies et échouées (tout code différent de 200)
+- Diagramme en barres des codes HTTP avec Matplotlib
 
-Un serveur écrit des milliers de lignes de logs par heure. Dans un fichier texte, elles sont impossibles à exploiter à la main. En les stockant dans une base de données, on peut les compter, les trier, les comparer et détecter des anomalies en quelques requêtes.
+**MySQL**
+- Import des logs avec des requêtes paramétrées
+- Statistiques par code HTTP et par adresse IP
+- Vues `erreurs` et `erreurs_par_ip`
+- Fonction `categorie()`
+- Déclencheurs `verifier_code` et `alerte_sensible`
+- Procédure avec curseur `detecter_ip_suspectes()`
+- Transaction avec `ROLLBACK`, utilisateurs et droits (`GRANT`, `REVOKE`)
 
-##Comment ça marche
-
-```
-Fichiers de logs  ->  Parseur Python  ->  Base MySQL  ->  Analyses SQL  ->  Alertes
- (Nginx, SSH)         (expressions        (tables         (12 requêtes)     (8 règles)
-                       régulières)         reliées)
-```
-
-1. **Lecture** : chaque ligne de log est découpée en champs (date, niveau, service, adresse IP, message).
-2. **Import** : les lignes valides sont enregistrées dans MySQL, les lignes illisibles sont mises de côté.
-3. **Analyse** : des requêtes SQL calculent des statistiques (erreurs par service, pages les plus demandées...).
-4. **Alertes** : des règles détectent les comportements suspects et les enregistrent dans la base.
-
-## Technologies
-
-| Outil | Rôle |
-|---|---|
-| Python 3.10+ | Lecture, découpage et import des logs |
-| MySQL 8.0+ | Stockage et analyse des données |
-| `mysql-connector-python` | Connexion entre Python et MySQL |
-| `pytest` | Tests automatiques du parseur |
-| Machine virtuelle Ubuntu (Nginx ) | Source des logs réels |
-
-## Contenu du projet
+## Structure
 
 | Fichier | Rôle |
 |---|---|
-| `sql/schema.sql` | Crée les tables, les index et la vue |
-| `db.py` | Connexion à MySQL |
-| `creer_base.py` | Lance la création des tables |
-| `parseur_reel.py` | Découpe les lignes Nginx et SSH |
-| `ingest.py` | Importe un fichier de logs dans la base |
-| `analyse.py` | Exécute 12 requêtes d'analyse |
-| `alertes.py` | Détecte les anomalies et remplit la table `alertes` |
-| `verifier_logs.py` | Contrôle les logs sans utiliser MySQL |
-| `test_parseur_reel.py` | Tests automatiques du parseur |
-| `generer_logs_reels.py` | Génère un jeu de logs de démonstration |
-| `data/` | Fichiers de logs (`nginx_access.log`, `auth.log`) |
+| `nettoyage.py` | Lecture et structuration des logs |
+| `analyse.py` | Consultation, filtrage et classements |
+| `statistique.py` | Pourcentages et graphique |
+| `dossier/connexion.py` | Connexion à MySQL |
+| `dossier/importer.py` | Import des logs dans la base |
+| `logs_db.sql` | Création de la base et de la table `logs` |
+| `logs_db_suite.sql` | Table `alertes`, analyses et objets SQL |
+| `access_web.log` | Jeu de logs |
 
-## La base de données
+## Prérequis
 
-| Table | Contenu |
-|---|---|
-| `services` | Liste des services (`nginx`, `sshd`, `cron`...) |
-| `logs` | Une ligne par log valide : date, niveau, service, IP, message |
-| `fichiers_importes` | Mémorise chaque fichier importé pour éviter les doublons |
-| `logs_rejetes` | Lignes illisibles, conservées pour mesurer la qualité des données |
-| `alertes` | Anomalies détectées |
-| `v_erreurs` (vue) | Raccourci qui ne montre que les erreurs |
-
-Liens : un service émet plusieurs logs ; un fichier contient plusieurs logs et plusieurs lignes rejetées.
-
-##Installation
-
-**1. Préparer MySQL** (dans MySQL Workbench) :
-
-```sql
-CREATE DATABASE loghub CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-CREATE USER 'loghub_user'@'localhost' IDENTIFIED BY 'ITIRC';
-GRANT ALL PRIVILEGES ON loghub.* TO 'loghub_user'@'localhost';
-FLUSH PRIVILEGES;
-```
-
-**2. Installer les bibliothèques Python** :
+- Python 3
+- MySQL Server et MySQL Workbench
 
 ```bash
-python -m pip install mysql-connector-python pytest
+pip install mysql-connector-python matplotlib
 ```
 
-**3. Configurer la connexion** : dans `db.py`, mettre le mot de passe choisi à l'étape 1 (ou le définir avec la variable d'environnement `LOGHUB_PASSWORD`). Ne jamais publier un vrai mot de passe sur GitHub.
+## Installation de la base
 
-##Utilisation
+1. Dans MySQL Workbench, exécuter `logs_db.sql`. **Attention :** si le script contient `DROP TABLE`, les logs existants sont effacés.
+2. Dans un terminal PowerShell, importer les logs **une seule fois** :
 
-Toutes les commandes se lancent depuis le dossier du projet.
+```powershell
+cd dossier
+$env:MYSQL_PASSWORD="votre_mot_de_passe"
+python importer.py access_web.log
+```
+
+Sous Linux, utiliser `export MYSQL_PASSWORD="admin/votre password"`.
+
+3. Dans Workbench, exécuter `logs_db_suite.sql`.
+
+Ce dernier script vide la table `alertes` et recrée les utilisateurs `analyste` et `importateur`. Leurs mots de passe sont des exemples à changer.
+
+## Analyses en Python
+
+Depuis la racine du projet :
 
 ```bash
-python creer_base.py                                         # crée les tables
-python ingest.py data/nginx_access.log --format nginx        # importe les logs web
-python ingest.py data/auth.log --format ssh                  # importe les logs SSH
-python alertes.py                                            # détecte les anomalies
-python analyse.py                                            # affiche les analyses
+python analyse.py
+python statistique.py
 ```
 
-Options utiles :
+Au démarrage, saisir le chemin du fichier : `access_web.log`.
 
-```bash
-python analyse.py --liste                 # liste des analyses disponibles
-python analyse.py --requete top_404       # une seule analyse
-python analyse.py --csv                   # exporte les résultats dans docs/
-python verifier_logs.py                   # contrôle des logs sans MySQL
-pytest                                    # lance les tests
+## Résultats sur le jeu fourni
+
+| Code HTTP | Requêtes | Part |
+|---|---|---|
+| 200 (succès) | 117 | 25,77 % |
+| 404 (introuvable) | 328 | 72,25 % |
+| 405 (méthode non autorisée) | 9 | 1,98 % |
+| **Total** | **454** | **100 %** |
+
+La procédure de détection (seuil de 20 erreurs) signale l'adresse `192.168.11.218`, avec 337 erreurs.
+
+## Modèle de données
+
+```text
+logs    (id, ip, date_heure, methode, requete, code_http, taille, client_http)
+alertes (id, ip, message, date_alerte)
 ```
 
-##Résultats attendus avec les logs fournis
+Les clés primaires sont les colonnes `id`. Il n'y a pas de clé étrangère.
 
-Après l'import : **5 645 logs** dans la base et **6 lignes rejetées**.
+## Limites
 
-Relancer un import affiche `Fichier déjà importé` : le même fichier ne peut pas être enregistré deux fois.
+- Les menus Python lisent le fichier de logs, pas la base de données.
+- Importer deux fois le même fichier crée des doublons.
+- Le jeu de logs provient presque entièrement d'une seule adresse IP.
 
-`alertes.py` détecte **8 alertes** :
+## Équipe
 
-| Type d'alerte | Ce qui est détecté |
-|---|---|
-| Force brute SSH | 3 adresses IP avec plus de 20 échecs de connexion (la plus active en compte 110) |
-| Pic d'erreurs serveur | 75 erreurs 500/502 en moins de 10 minutes, le 4 décembre vers 14h20 |
-| Scanner web | 2 adresses IP qui testent des pages comme `/.env` ou `/wp-login.php` |
-| Force brute web | 89 mots de passe refusés sur `/api/login` depuis une même IP |
+- OFKIRE Ibrahim
+- LHMAIME Yassine
 
-##Ce qui garantit la fiabilité des données
-
-- **Pas de doublons** : chaque fichier est identifié par son empreinte SHA-256.
-- **Tout ou rien** : si l'import échoue au milieu, rien n'est enregistré (transaction).
-- **Lignes illisibles conservées** : elles vont dans `logs_rejetes` au lieu d'être perdues.
-- **Requêtes sécurisées** : les valeurs sont passées en paramètres, ce qui évite l'injection SQL.
-
-##Compétences mises en pratique
-
-- **SQL** : création de tables et d'index, clés étrangères, jointures, regroupements (`GROUP BY`, `HAVING`), fonctions de fenêtre (`LAG`, `ROW_NUMBER`), vue, transactions.
-- **Python** : expressions régulières, lecture de fichiers, connexion à une base, requêtes paramétrées, gestion d'erreurs, ligne de commande (`argparse`), tests (`pytest`).
-
-##Avancement
-
-- [x] Environnement et structure du projet
-- [x] Schéma de la base de données
-- [x] Parseurs de logs Nginx et SSH, avec tests
-- [x] Import dans MySQL (sans doublon, tout ou rien)
-- [x] Logs réels issus d'une machine virtuelle
-- [ ] Analyses SQL
-- [ ] Alertes automatiques
-- [ ] Graphiques (`rapport.py`)
-- [ ] Mesures de performance (avec et sans index)
-- [ ] Rapport écrit et soutenance
-
-##Limites et pistes d'amélioration
-
-- Les seuils des alertes (20 échecs, 10 erreurs...) sont fixes : on pourrait les rendre configurables.
-- L'import se fait fichier par fichier : on pourrait le rendre automatique et continu.
-- Un tableau de bord (Streamlit) permettrait de visualiser les résultats en direct.
-- Pour de très gros volumes, il faudrait partitionner la table `logs` ou changer de moteur de base.
-
-##Équipe
-
-- Nom 1 : OFKIRE IBRAHIM
-- Nom 2 : LHMAIME YASSINE
-
-Module SQL et Python, encadré par : M.BOKSIM
+Module SQL et Python, encadré par M. BOKSIM.
