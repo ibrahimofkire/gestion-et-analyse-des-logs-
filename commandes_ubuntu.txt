@@ -1,0 +1,5 @@
+sudo journalctl -n 100 --since "5 minutes ago" --no-pager >> /tmp/mes-logs.txt
+sudo chmod 666 /tmp/mes-logs.txt
+# Rendre les fichiers lisibles pour le téléchargement
+sudo chmod 666 /tmp/web-3jours.txt /tmp/ssh-3jours.txt
+
